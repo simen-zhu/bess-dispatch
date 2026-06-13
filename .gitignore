@@ -3,3 +3,4 @@ data/*.csv
 
 # macOS
 .DS_Store
+__pycache__/
