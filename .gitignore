@@ -1,0 +1,5 @@
+# ComStock CSV data (large, publicly available from NREL S3)
+data/*.csv
+
+# macOS
+.DS_Store
